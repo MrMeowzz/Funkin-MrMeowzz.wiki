@@ -7,6 +7,7 @@ Monster fixed and added
 
 Tankman Stuff Currently added:
 Background (not finished) in Ugh
+Tankmen GF (not finished) in Ugh
 BF holding GF in Stress
 Tankman (offsets bit weird)
 Tankman in story mode
