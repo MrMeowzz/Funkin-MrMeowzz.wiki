@@ -1,0 +1,1 @@
+![](https://static.wikia.nocookie.net/debatesjungle/images/1/12/BOYFRIEND.png/revision/latest?cb=20210221080340)
