@@ -1,11 +1,11 @@
-Stuff Currently added:
+# Stuff Currently added:
 Dialog for tutorial and week 1
 Dababy car on title
 Icons by songs
 Monster fixed and added
 
 
-Tankman Stuff Currently added:
+# Tankman Stuff Currently added:
 Background (not finished) in Ugh
 Tankmen GF (not finished) in Ugh
 BF holding GF in Stress
