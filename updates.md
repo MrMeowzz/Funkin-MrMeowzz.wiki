@@ -7,6 +7,11 @@ Icons by songs
 
 Monster fixed and added
 
+No iPhone monster song
+
+Practice mode
+
+Death counter
 
 # Tankman Stuff Currently added:
 Background (tank doesn't move yet)
