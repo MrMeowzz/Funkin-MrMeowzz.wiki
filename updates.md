@@ -5,13 +5,21 @@ Dababy car on title
 
 Icons by songs
 
-Monster fixed and added
+Fixed Monster character and song
 
 No iPhone monster song
 
 Practice mode
 
 Death counter
+
+Skip song button
+
+Yellow bar when health full
+
+Dialog
+
+Change difficulty button
 
 ![](https://static.wikia.nocookie.net/fridaynightfunkin/images/e/e9/Gfboombox.gif/revision/latest?cb=20210331213133)
 
