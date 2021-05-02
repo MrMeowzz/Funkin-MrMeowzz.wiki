@@ -22,7 +22,7 @@
 ![](https://static.wikia.nocookie.net/fridaynightfunkin/images/e/e9/Gfboombox.gif/revision/latest?cb=20210331213133)
 
 # Tankman Stuff Currently added:
-Background (tank doesn't move yet)
+- Background (tank doesn't move yet)
 
 - Tankmen GF
 
