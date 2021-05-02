@@ -13,6 +13,8 @@ Practice mode
 
 Death counter
 
+![](https://static.wikia.nocookie.net/fridaynightfunkin/images/e/e9/Gfboombox.gif/revision/latest?cb=20210331213133)
+
 # Tankman Stuff Currently added:
 Background (tank doesn't move yet)
 
@@ -31,3 +33,5 @@ All week 7 songs
 Health icons
 
 Pretty good animation
+
+![](https://i.kym-cdn.com/photos/images/original/002/079/439/5e0.gif)
