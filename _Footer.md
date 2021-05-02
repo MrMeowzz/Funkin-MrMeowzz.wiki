@@ -1,1 +1,1 @@
-![](https://static.wikia.nocookie.net/debatesjungle/images/1/12/BOYFRIEND.png/revision/latest?cb=20210221080340)
+![](https://static.wikia.nocookie.net/fridaynightfunkin/images/2/2d/FUNNY_RAPPING.gif/revision/latest/scale-to-width-down/250?cb=20210130213716)
