@@ -15,7 +15,7 @@ Tankmen GF
 
 BF holding GF in Stress
 
-Tankman (offsets bit weird)
+Tankman
 
 Week 7 with tankman in story mode menu
 
@@ -24,3 +24,5 @@ BF holding GF death animation
 All week 7 songs
 
 Health icons
+
+Pretty good animation
