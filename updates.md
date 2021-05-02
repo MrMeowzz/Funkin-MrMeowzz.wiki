@@ -1,45 +1,43 @@
 # Stuff Currently added:
-Dialog for tutorial and week 1
+- Dialog for tutorial and week 1
 
-Dababy car on title
+- Dababy car on title
 
-Icons by songs
+- Icons by songs
 
-Fixed Monster character and song
+- Fixed Monster character and song
 
-No iPhone monster song
+- No iPhone monster song
 
-Practice mode
+- Practice mode
 
-Death counter
+- Death counter
 
-Skip song button
+- Skip song button
 
-Yellow bar when health full
+- Yellow bar when health full
 
-Dialog
-
-Change difficulty button
+- Change difficulty button
 
 ![](https://static.wikia.nocookie.net/fridaynightfunkin/images/e/e9/Gfboombox.gif/revision/latest?cb=20210331213133)
 
 # Tankman Stuff Currently added:
 Background (tank doesn't move yet)
 
-Tankmen GF
+- Tankmen GF
 
-BF holding GF in Stress
+- BF holding GF in Stress
 
-Tankman
+- Tankman
 
-Week 7 with tankman in story mode menu
+- Week 7 with tankman in story mode menu
 
-BF holding GF death animation
+- BF holding GF death animation
 
-All week 7 songs
+- All week 7 songs
 
-Health icons
+- Health icons
 
-Pretty good animation
+- Pretty good animation
 
 ![](https://i.kym-cdn.com/photos/images/original/002/079/439/5e0.gif)
