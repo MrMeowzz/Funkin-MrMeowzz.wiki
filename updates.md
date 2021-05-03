@@ -19,7 +19,7 @@
 
 - Change difficulty button
 
-- Improved Icons (Credit: FNF Fps Plus)
+- Improved Icons (Credit: FNF FPS Plus)
 
 ![](https://static.wikia.nocookie.net/fridaynightfunkin/images/e/e9/Gfboombox.gif/revision/latest?cb=20210331213133)
 
