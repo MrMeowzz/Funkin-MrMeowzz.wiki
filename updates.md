@@ -21,6 +21,12 @@
 
 - Improved Icons (Credit: FNF FPS Plus)
 
+- Health stat
+
+- Misses stat
+
+- BPM in corner in pause menu
+
 ![](https://static.wikia.nocookie.net/fridaynightfunkin/images/e/e9/Gfboombox.gif/revision/latest?cb=20210331213133)
 
 # Tankman Stuff Currently added:
