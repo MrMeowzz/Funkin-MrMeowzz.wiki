@@ -1,5 +1,5 @@
 # Stuff Currently added:
-- Dialog for tutorial and week 1 (Credit: FNF Restored)
+- Dialog for tutorial and week 1
 
 - Dababy car on title
 
@@ -19,13 +19,32 @@
 
 - Change difficulty button
 
-- Improved Icons (Credit: FNF FPS Plus)
+- Improved Icons
 
 - Health stat
 
 - Misses stat
 
 - BPM in corner in pause menu
+
+- Accuracy in left corner
+
+- Remaining song length in right corner
+
+- Playable characters
+
+- Tankman player saying ugh when U is pressed
+
+- Pixel playable characters
+
+# Credits: 
+[Pixel Tankman: badcoffeetimeguy](https://gamebanana.com/mods/185088)
+
+[Pixel Pico: AdvideGEP](https://gamebanana.com/mods/186906)
+
+[Improved Icons: Rozebud, Cval, KadeDev](https://gamebanana.com/mods/44201)
+
+[Fixed Mom Sprite and Portraits: Cval, Rozebud](https://gamebanana.com/mods/44223)
 
 ![](https://static.wikia.nocookie.net/fridaynightfunkin/images/e/e9/Gfboombox.gif/revision/latest?cb=20210331213133)
 
@@ -49,5 +68,7 @@
 - Pretty good animation
 
 - Ugh animation
+
+-
 
 ![](https://i.kym-cdn.com/photos/images/original/002/079/439/5e0.gif)
