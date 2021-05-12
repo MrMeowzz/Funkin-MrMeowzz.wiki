@@ -48,6 +48,8 @@
 
 [No Among Us Song: fluffyhairslol](https://twitter.com/fluffyhairslol/status/1383221646287196168)
 
+[No Among Us Tankman Sprite: Regulartae](https://www.youtube.com/watch?v=5bLFAe5Ef3k)
+
 ![](https://static.wikia.nocookie.net/fridaynightfunkin/images/e/e9/Gfboombox.gif/revision/latest?cb=20210331213133)
 
 # Tankman Stuff Currently added:
