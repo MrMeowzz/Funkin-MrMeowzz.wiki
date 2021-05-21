@@ -50,6 +50,10 @@
 
 [No Among Us Tankman Sprite: Regulartae](https://www.youtube.com/watch?v=5bLFAe5Ef3k)
 
+[Among Us Drip Song and Sprites: JoeSeff, Leonz](https://gamebanana.com/mods/186936)
+
+[Among Us GF Sprite: ScreechyAurora](https://gamebanana.com/mods/186938)
+
 ![](https://static.wikia.nocookie.net/fridaynightfunkin/images/e/e9/Gfboombox.gif/revision/latest?cb=20210331213133)
 
 # Tankman Stuff Currently added:
