@@ -29,6 +29,8 @@
 
 - Accuracy in left corner
 
+- Rating in corner
+
 - Remaining song length in right corner
 
 - Playable characters
@@ -36,6 +38,10 @@
 - Tankman player saying ugh when U is pressed
 
 - Pixel playable characters
+
+- Among Us Drip Song
+
+- No Among Us Song
 
 # Credits: 
 [Pixel Tankman: badcoffeetimeguy](https://gamebanana.com/mods/185088)
