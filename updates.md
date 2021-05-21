@@ -54,6 +54,8 @@
 
 [Among Us GF Sprite: ScreechyAurora](https://gamebanana.com/mods/186938)
 
+**IF YOU ARE THE CREATOR OF AN ASSET YOU WOULD LIKE ME TO REMOVE, FEEL FREE TO MAKE AN [ISSUE](../../issues)**
+
 ![](https://static.wikia.nocookie.net/fridaynightfunkin/images/e/e9/Gfboombox.gif/revision/latest?cb=20210331213133)
 
 # Tankman Stuff Currently added:
