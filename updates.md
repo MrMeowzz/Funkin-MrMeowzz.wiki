@@ -60,6 +60,8 @@
 
 [Among Us GF Sprite: ScreechyAurora](https://gamebanana.com/mods/186938)
 
+[Help with Week 7 cutscenes: Growtopiafli](https://github.com/GrowtopiaFli/openfl-haxeflixel-video-code)
+
 **IF YOU ARE THE CREATOR OF AN ASSET YOU WOULD LIKE ME TO REMOVE, FEEL FREE TO MAKE AN [ISSUE](https://github.com/MrMeowzz/Funkin-MrMeowzz/issues/new)**
 
 ![](https://static.wikia.nocookie.net/fridaynightfunkin/images/e/e9/Gfboombox.gif/revision/latest?cb=20210331213133)
@@ -84,5 +86,7 @@
 - Pretty good animation
 
 - Ugh animation
+
+- Week 7 cutscenes
 
 ![](https://i.kym-cdn.com/photos/images/original/002/079/439/5e0.gif)
