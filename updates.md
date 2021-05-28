@@ -66,7 +66,7 @@
 
 ![](https://static.wikia.nocookie.net/fridaynightfunkin/images/e/e9/Gfboombox.gif/revision/latest?cb=20210331213133)
 
-# Tankman Stuff Currently added:
+# Tankman Stuff Currently added: (FINISHED)
 - Background
 
 - Tankmen GF
