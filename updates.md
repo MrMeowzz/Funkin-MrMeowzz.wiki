@@ -35,7 +35,9 @@
 
 - Playable characters
 
-- Tankman player saying ugh when U is pressed
+- Tankman player says ugh when U is pressed
+
+- no among us Tankman player yells when U is pressed
 
 - Pixel playable characters
 
