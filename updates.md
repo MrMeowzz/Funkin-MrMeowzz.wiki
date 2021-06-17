@@ -45,33 +45,6 @@
 
 - No Among Us Song
 
+- Week 7
+
 ![](https://static.wikia.nocookie.net/fridaynightfunkin/images/e/e9/Gfboombox.gif/revision/latest?cb=20210331213133)
-
-# Tankman Stuff Currently added: (FINISHED)
-- Background
-
-- Tankmen GF
-
-- BF holding GF in Stress
-
-- Tankman
-
-- Week 7 with tankman in story mode menu
-
-- BF holding GF death animation
-
-- All week 7 songs
-
-- Health icons
-
-- Pretty good animation
-
-- Ugh animation
-
-- Week 7 cutscenes
-
-- Pico speaker
-
-- tankmen in stress
-
-![](https://i.kym-cdn.com/photos/images/original/002/079/439/5e0.gif)
