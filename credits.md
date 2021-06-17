@@ -1,0 +1,20 @@
+# Credits: 
+[Pixel Tankman: badcoffeetimeguy](https://gamebanana.com/mods/185088)
+
+[Pixel Pico: AdvideGEP](https://gamebanana.com/mods/186906)
+
+[Improved Icons: Rozebud, Cval, KadeDev](https://gamebanana.com/mods/44201)
+
+[Fixed Mom Sprite and Portraits: Cval, Rozebud](https://gamebanana.com/mods/44223)
+
+[No Among Us Song: fluffyhairslol](https://twitter.com/fluffyhairslol/status/1383221646287196168)
+
+[No Among Us Tankman Sprite: Regulartae](https://www.youtube.com/watch?v=5bLFAe5Ef3k)
+
+[Among Us Drip Song and Sprites: JoeSeff, Leonz](https://gamebanana.com/mods/186936)
+
+[Among Us GF Sprite: ScreechyAurora](https://gamebanana.com/mods/186938)
+
+[Help with Week 7 cutscenes: Growtopiafli](https://github.com/GrowtopiaFli/openfl-haxeflixel-video-code)
+
+**IF YOU ARE THE CREATOR OF AN ASSET YOU WOULD LIKE ME TO REMOVE, FEEL FREE TO MAKE AN [ISSUE](https://github.com/MrMeowzz/Funkin-MrMeowzz/issues/new)**
