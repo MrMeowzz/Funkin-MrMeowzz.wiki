@@ -1,4 +1,4 @@
-# Stuff Currently added:
+# Stuff Currently Added:
 - Dialog for tutorial and week 1
 
 - Dababy car on title
