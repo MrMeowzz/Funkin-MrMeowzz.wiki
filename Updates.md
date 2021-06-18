@@ -1,4 +1,5 @@
-[Releases](https://github.com/MrMeowzz/Funkin-MrMeowzz/releases)
+Check [Releases](https://github.com/MrMeowzz/Funkin-MrMeowzz/releases) for change logs.
+
 # Stuff Currently Added:
 - Dialog for tutorial and week 1
 
