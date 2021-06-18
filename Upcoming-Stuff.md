@@ -1,5 +1,3 @@
-# Upcoming Stuff:
-
 - options menu
 
 - more advanced accuracy system
