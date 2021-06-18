@@ -1,4 +1,3 @@
-# Credits: 
 [Pixel Tankman: badcoffeetimeguy](https://gamebanana.com/mods/185088)
 
 [Pixel Pico: AdvideGEP](https://gamebanana.com/mods/186906)
