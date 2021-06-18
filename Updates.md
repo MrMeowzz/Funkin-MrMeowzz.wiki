@@ -1,3 +1,4 @@
+[Releases](https://github.com/MrMeowzz/Funkin-MrMeowzz/releases)
 # Stuff Currently Added:
 - Dialog for tutorial and week 1
 
