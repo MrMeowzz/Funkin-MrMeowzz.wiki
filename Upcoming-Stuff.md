@@ -1,4 +1,4 @@
-# Upcoming stuff:
+# Upcoming Stuff:
 
 - options menu
 
