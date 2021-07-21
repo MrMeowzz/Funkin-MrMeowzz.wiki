@@ -16,4 +16,10 @@
 
 [Help with Week 7 cutscenes: Growtopiafli](https://github.com/GrowtopiaFli/openfl-haxeflixel-video-code)
 
+[Most of clean mode assets: Verivik](https://gamebanana.com/mods/41277)
+
+[Clean version of xmas parents: Aayan6D](https://gamebanana.com/mods/186845)
+
+[Colored ratings: KadeDev](https://github.com/KadeDev/Kade-Engine)
+
 **IF YOU ARE THE CREATOR OF AN ASSET YOU WOULD LIKE ME TO REMOVE, FEEL FREE TO MAKE AN [ISSUE](https://github.com/MrMeowzz/Funkin-MrMeowzz/issues/new)**
