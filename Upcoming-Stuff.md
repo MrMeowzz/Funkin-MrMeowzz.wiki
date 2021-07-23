@@ -8,7 +8,7 @@
 
 - rework playable character system
 
-- added option to change note style in chart editor
+- add option to change note style in chart editor
 
 ![](https://img.kbhgames.com/2021/03/friday-night-funkin-v-s-whitty-full-week.png)
 
