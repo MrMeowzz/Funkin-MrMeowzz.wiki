@@ -8,8 +8,6 @@
 
 - rework playable character system
 
-- add option to change note style in chart editor
-
 ![](https://img.kbhgames.com/2021/03/friday-night-funkin-v-s-whitty-full-week.png)
 
 **(whitty not included in mr meowzz's fnf)**
