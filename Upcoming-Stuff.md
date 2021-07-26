@@ -1,12 +1,14 @@
-- more advanced accuracy system
+- [1] more advanced accuracy system
 
-- easy and hard difficulties mapped in among us drip song
+- [5] easy and hard difficulties mapped in among us drip song
 
-- monster section mapped in iphone song for easy and hard difficulties
+- [4] monster section mapped in iphone song for easy and hard difficulties
 
-- more playable characters (or even all of them 😳)
+- [3] more playable characters (or even all of them 😳)
 
-- rework playable character system
+- [2] rework playable character system
+
+(Priority levels are in brackets)
 
 ![](https://img.kbhgames.com/2021/03/friday-night-funkin-v-s-whitty-full-week.png)
 
