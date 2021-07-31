@@ -1,6 +1,6 @@
 - [1] more advanced accuracy system
 
-- [2] more playable characters (or even all of them 😳)
+- [2] make all characters playable
 
 - [3] dialog from [fnf restored](https://gamebanana.com/mods/44223) for weeks 2-5
 
