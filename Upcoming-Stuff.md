@@ -1,12 +1,10 @@
 - [1] more advanced accuracy system
 
-- [5] easy and hard difficulties mapped in among us drip song
+- [4] easy and hard difficulties mapped in among us drip song
 
-- [4] monster section mapped in iphone song for easy and hard difficulties
+- [3] monster section mapped in iphone song for easy and hard difficulties
 
-- [3] more playable characters (or even all of them 😳)
-
-- [2] rework playable character system
+- [2] more playable characters (or even all of them 😳)
 
 (Priority levels are in brackets)
 
