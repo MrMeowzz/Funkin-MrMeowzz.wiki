@@ -2,7 +2,7 @@
 
 [Pixel Pico: AdvideGEP](https://gamebanana.com/mods/186906)
 
-[Improved Icons: Rozebud, Cval, KadeDev](https://gamebanana.com/mods/44201)
+[Improved Icons: Rozebud, Cval](https://gamebanana.com/mods/44201)
 
 [Fixed Mom Sprite and Portraits: Cval, Rozebud](https://gamebanana.com/mods/44223)
 
@@ -21,5 +21,11 @@
 [Clean version of xmas parents: Aayan6D](https://gamebanana.com/mods/186845)
 
 [Colored ratings: KadeDev](https://github.com/KadeDev/Kade-Engine)
+
+[Miss animation sprites: RiverOaken, Bmv277](https://gamebanana.com/mods/44205)
+
+[Remixed Version of menu music: DeceptedParasite](https://github.com/DeceptedParasite)
+
+[^ Original Audio File](https://drive.google.com/file/d/1jCvEqivAJqxoJMv-MuOAonu13Y_oh8GZ/view?usp=sharing)
 
 **IF YOU ARE THE CREATOR OF AN ASSET YOU WOULD LIKE ME TO REMOVE, FEEL FREE TO MAKE AN [ISSUE](https://github.com/MrMeowzz/Funkin-MrMeowzz/issues/new)**
