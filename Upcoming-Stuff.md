@@ -2,7 +2,7 @@
 
 - [2] more playable characters (or even all of them 😳)
 
-- [3] dialog from [fnf restored](https://gamebanana.com/mods/44223)
+- [3] dialog from [fnf restored](https://gamebanana.com/mods/44223) for weeks 2-5
 
 - [4] monster section mapped in iphone song for easy and hard difficulties
 
