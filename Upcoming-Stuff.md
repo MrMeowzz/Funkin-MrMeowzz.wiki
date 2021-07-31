@@ -1,10 +1,12 @@
 - [1] more advanced accuracy system
 
-- [4] easy and hard difficulties mapped in among us drip song and improve current chart
-
-- [3] monster section mapped in iphone song for easy and hard difficulties
-
 - [2] more playable characters (or even all of them 😳)
+
+- [3] dialog from [fnf restored](https://gamebanana.com/mods/44223)
+
+- [4] monster section mapped in iphone song for easy and hard difficulties
+
+- [5] easy and hard difficulties mapped in among us drip song and improve current chart
 
 (Priority levels are in brackets)
 
