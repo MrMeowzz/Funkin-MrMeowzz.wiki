@@ -1,10 +1,10 @@
 - [1] more advanced accuracy system
 
-- [2] make all characters playable
+- [2] dialog from [fnf restored](https://gamebanana.com/mods/44223) for weeks 2-5
 
-- [3] dialog from [fnf restored](https://gamebanana.com/mods/44223) for weeks 2-5
+- [3] keybinds
 
-- [4] keybinds
+- [4] make all characters playable
 
 - [5] monster section mapped in iphone song for easy and hard difficulties
 
