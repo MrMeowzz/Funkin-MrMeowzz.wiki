@@ -4,9 +4,11 @@
 
 - [3] dialog from [fnf restored](https://gamebanana.com/mods/44223) for weeks 2-5
 
-- [4] monster section mapped in iphone song for easy and hard difficulties
+- [4] keybinds
 
-- [5] easy and hard difficulties mapped in among us drip song and improve current chart
+- [5] monster section mapped in iphone song for easy and hard difficulties
+
+- [6] easy and hard difficulties mapped in among us drip song and improve current chart
 
 (Priority levels are in brackets, doesn't mean that they will be added in that exact order)
 
