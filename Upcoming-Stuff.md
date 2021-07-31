@@ -1,6 +1,6 @@
 - [1] more advanced accuracy system
 
-- [4] easy and hard difficulties mapped in among us drip song
+- [4] easy and hard difficulties mapped in among us drip song and improve current chart
 
 - [3] monster section mapped in iphone song for easy and hard difficulties
 
