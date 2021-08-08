@@ -1,4 +1,4 @@
-- [1] more advanced accuracy system
+- [1] more advanced accuracy system (in the works)
 
 - [2] dialog from [fnf restored](https://gamebanana.com/mods/44223) for weeks 2-5
 
