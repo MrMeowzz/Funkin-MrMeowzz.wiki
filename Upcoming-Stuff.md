@@ -1,14 +1,16 @@
 - [1] more advanced accuracy system (in the works)
 
-- [2] dialog from [fnf restored](https://gamebanana.com/mods/44223) for weeks 2-5
+- [2] sustain notes for note types
 
-- [3] keybinds
+- [3] dialog from [fnf restored](https://gamebanana.com/mods/44223) for weeks 2-5
 
-- [4] make all characters playable
+- [4] keybinds
 
-- [5] monster section mapped in iphone song for easy and hard difficulties
+- [5] make all characters playable
 
-- [6] easy and hard difficulties mapped in among us drip song and improve current chart
+- [6] monster section mapped in iphone song for easy and hard difficulties
+
+- [7] easy and hard difficulties mapped in among us drip song and improve current chart
 
 (Priority levels are in brackets, doesn't mean that they will be added in that exact order)
 
