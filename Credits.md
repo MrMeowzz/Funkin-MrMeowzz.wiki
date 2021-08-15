@@ -28,4 +28,6 @@
 
 [^ Original Audio File](https://drive.google.com/file/d/1jCvEqivAJqxoJMv-MuOAonu13Y_oh8GZ/view?usp=sharing)
 
+[Ugh Hard Plus Chart: DeceptedParasite](https://github.com/DeceptedParasite)
+
 **IF YOU ARE THE CREATOR OF AN ASSET YOU WOULD LIKE ME TO REMOVE, FEEL FREE TO MAKE AN [ISSUE](https://github.com/MrMeowzz/Funkin-MrMeowzz/issues/new)**
