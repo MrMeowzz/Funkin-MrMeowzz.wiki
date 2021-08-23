@@ -30,4 +30,10 @@
 
 [Ugh Hard Plus Chart: DeceptedParasite](https://github.com/DeceptedParasite)
 
+[Tabi Notes: Tenzubushi](https://gamebanana.com/mods/286388)
+
+[Kapi Notes: PaperKitty](https://gamebanana.com/mods/44683)
+
+[Camellia Notes: SugarRatio](https://gamebanana.com/mods/290601)
+
 **IF YOU ARE THE CREATOR OF AN ASSET YOU WOULD LIKE ME TO REMOVE, FEEL FREE TO MAKE AN [ISSUE](https://github.com/MrMeowzz/Funkin-MrMeowzz/issues/new)**
