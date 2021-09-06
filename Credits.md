@@ -36,4 +36,6 @@
 
 [Camellia Notes: SugarRatio](https://gamebanana.com/mods/290601)
 
+[Everything B-Side: Rozebud, JADS, Cval](https://gamebanana.com/mods/42724)
+
 **IF YOU ARE THE CREATOR OF AN ASSET YOU WOULD LIKE ME TO REMOVE, FEEL FREE TO MAKE AN [ISSUE](https://github.com/MrMeowzz/Funkin-MrMeowzz/issues/new)**
