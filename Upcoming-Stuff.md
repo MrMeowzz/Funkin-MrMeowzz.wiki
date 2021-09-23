@@ -4,13 +4,11 @@
 
 - [3] dialog from [fnf restored](https://gamebanana.com/mods/44223) for weeks 2-5
 
-- [4] keybinds
-
-- [5] make all characters playable
+- [4] make all characters playable
 
 (Priority levels are in brackets, doesn't mean that they will be added in that exact order)
 
-![](https://img.kbhgames.com/2021/03/friday-night-funkin-v-s-whitty-full-week.png)
+![](https://i.ibb.co/JdnRJ4T/whittycancelled.png)
 
 **(whitty not included in mr meowzz's fnf)**
 
