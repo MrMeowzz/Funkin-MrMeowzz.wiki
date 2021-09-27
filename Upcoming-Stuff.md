@@ -6,6 +6,10 @@
 
 - [4] make all characters playable
 
+- [?] B??p???
+
+- [?] B????? I????
+
 (Priority levels are in brackets, doesn't mean that they will be added in that exact order)
 
 ![](https://i.ibb.co/JdnRJ4T/whittycancelled.png)
