@@ -6,9 +6,9 @@
 
 - [4] make all characters playable
 
-- [?] B??p???
+- [?] B _ _ p _ _ _
 
-- [?] B????? I????
+- [?] B _ _ _ _ _ I _ _ _ _
 
 (Priority levels are in brackets, doesn't mean that they will be added in that exact order)
 
