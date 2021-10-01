@@ -4,13 +4,13 @@
 
 - [3] dialog from [fnf restored](https://gamebanana.com/mods/44223) for weeks 2-5
 
-- [4] make all characters playable
+- [4] Switch  Sides
+
+- [5] make all characters playable
 
 - [?] B _ _ p _ _ _
 
 - [?] _ _ _ _ _ r  _ n _ _ _
-
-- [?] S _ _ _  _ _ _ _ s
 
 - [?] _ _ _ c _  _ _ t t _ _ _ s _ e n _
 
