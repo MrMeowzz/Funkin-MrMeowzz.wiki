@@ -8,11 +8,11 @@
 
 - [5] make all characters playable
 
-- [?] B _ _ p _ _ _
+- [?] B _ _ p _ a _
 
-- [?] _ _ _ _ _ r  _ n _ _ _
+- [?] _ e _ _ _ r  _ n _ _ t
 
-- [?] _ _ _ c _  _ _ t t _ _ _ s _ e n _
+- [?] Q _ _ c _  _ _ t t i _ _ s _ e n _
 
 (Priority levels are in brackets, doesn't mean that they will be added in that exact order)
 
