@@ -4,7 +4,7 @@
 
 - [3] dialog from [fnf restored](https://gamebanana.com/mods/44223) for weeks 2-5
 
-- [4] Switch  Sides
+- [4] **Switch Sides** button in pause menu
 
 - [5] make all characters playable
 
