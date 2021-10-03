@@ -6,11 +6,11 @@
 
 - [4] **Switch Sides** button in pause menu
 
-- [5] make all characters playable
+- [5] **Better Input**
+
+- [6] make all characters playable
 
 - [?] B _ _ p _ a _
-
-- [?] _ e t _ e r  _ n _ u t
 
 - [?] Q _ _ c _  _ _ t t i _ _ s _ e n _
 
