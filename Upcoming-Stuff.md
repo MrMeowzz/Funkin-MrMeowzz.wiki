@@ -1,8 +1,6 @@
 - [1] **Switch Sides** button in pause menu
 
-- [2] **Better Input**
-
-- [3] make all characters playable
+- [2] make all characters playable
 
 - [?] B _ _ p _ a _
 
