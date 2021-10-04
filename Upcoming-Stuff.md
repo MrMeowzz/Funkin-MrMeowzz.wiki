@@ -1,18 +1,12 @@
-- [1] monster section mapped in iphone song for easy and hard difficulties
+- [1] **Switch Sides** button in pause menu
 
-- [2] easy and hard difficulties mapped in among us drip song and improve current chart
+- [2] **Better Input**
 
-- [3] dialog from [fnf restored](https://gamebanana.com/mods/44223) for weeks 2-5
-
-- [4] **Switch Sides** button in pause menu
-
-- [5] **Better Input**
-
-- [6] make all characters playable
+- [3] make all characters playable
 
 - [?] B _ _ p _ a _
 
-- [?] Q _ _ c _  _ _ t t i _ _ s _ e n _
+- [?] Q _ i c _  _ e t t i _ _ s _ e n _
 
 (Priority levels are in brackets, doesn't mean that they will be added in that exact order)
 
