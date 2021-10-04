@@ -1,3 +1,5 @@
+[the entire friday night funkin' game and everything it has turned into today: ninjamuffin99, PhantomArcade3K, Evilsk8r, Kawaisprite](https://github.com/ninjamuffin99/funkin)
+
 [Pixel Tankman: badcoffeetimeguy](https://gamebanana.com/mods/185088)
 
 [Pixel Pico: AdvideGEP](https://gamebanana.com/mods/186906)
