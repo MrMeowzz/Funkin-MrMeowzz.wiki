@@ -2,9 +2,7 @@
 
 - [2] make all characters playable
 
-- [?] B _ _ p _ a _
-
-- [?] Q _ i c _  _ e t t i _ _ s _ e n _
+- [3] Botplay
 
 (Priority levels are in brackets, doesn't mean that they will be added in that exact order)
 
