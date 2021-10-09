@@ -1,8 +1,8 @@
 - [1] Middlescroll
 
-- [2] make all characters playable via change character button in pause menu
+- [2] Botplay
 
-- [3] Botplay
+- [3] make all characters playable via change character button in pause menu
 
 - [4] clean up the code and assets lmaoooooooooooooooooo
 
