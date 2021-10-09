@@ -1,10 +1,8 @@
-- [1] **Switch Sides** button in pause menu
+- [1] Middlescroll
 
-- [2] Middlescroll
+- [2] make all characters playable via change character button in pause menu
 
-- [3] make all characters playable
-
-- [4] Botplay
+- [3] Botplay
 
 (Priority levels are in brackets, doesn't mean that they will be added in that exact order)
 
