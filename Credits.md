@@ -24,7 +24,7 @@
 
 [Colored ratings: KadeDev](https://github.com/KadeDev/Kade-Engine)
 
-[Miss animation sprites: RiverOaken, Bmv277](https://gamebanana.com/mods/44205)
+[Miss animation sprites: RiverOaken, Bmv277, HoodiedFoliage](https://gamebanana.com/mods/44205)
 
 [Remixed Version of menu music: DeceptedParasite](https://github.com/DeceptedParasite)
 
