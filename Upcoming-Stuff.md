@@ -4,6 +4,8 @@
 
 - [3] Botplay
 
+- [4] clean up the code lmaoooooooooooooooooo
+
 (Priority levels are in brackets, doesn't mean that they will be added in that exact order)
 
 ![](https://i.ibb.co/JdnRJ4T/whittycancelled.png)
