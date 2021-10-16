@@ -1,4 +1,4 @@
-- Pixel fire note is not positioned correctly on enemy side when using middlescroll
+- Pixel fire note is not positioned correctly on enemy side when using middlescroll [will be fixed next update]
 
 ![image](https://user-images.githubusercontent.com/41499772/137580956-8e51d2da-b242-4375-a608-a90e4ddbbc1d.png)
 
