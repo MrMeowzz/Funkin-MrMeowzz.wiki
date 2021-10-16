@@ -40,4 +40,6 @@
 
 [Mostly Everything B-Side: Rozebud, JADS, Cval](https://gamebanana.com/mods/42724)
 
+[Shiver: JADS, Rozebud](https://gamebanana.com/mods/45662)
+
 **IF YOU ARE THE CREATOR OF AN ASSET YOU WOULD LIKE ME TO REMOVE, FEEL FREE TO MAKE AN [ISSUE](https://github.com/MrMeowzz/Funkin-MrMeowzz/issues/new)**
