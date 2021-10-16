@@ -1,3 +1,5 @@
 - Pixel fire note is not positioned correctly on enemy side when using middlescroll
 
+![image](https://user-images.githubusercontent.com/41499772/137580956-8e51d2da-b242-4375-a608-a90e4ddbbc1d.png)
+
 ![](https://static.wikia.nocookie.net/fridaynightfunking/images/9/9a/GarcelloGhostyAnim.gif/revision/latest/scale-to-width-down/248?cb=20210504015800)
