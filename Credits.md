@@ -42,4 +42,6 @@
 
 [Shiver: JADS, Rozebud](https://gamebanana.com/mods/45662)
 
+[High Effort Ugh Chart: Rozebud](https://gamebanana.com/mods/44306)
+
 **IF YOU ARE THE CREATOR OF AN ASSET YOU WOULD LIKE ME TO REMOVE, FEEL FREE TO MAKE AN [ISSUE](https://github.com/MrMeowzz/Funkin-MrMeowzz/issues/new)**
